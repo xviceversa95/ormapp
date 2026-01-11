@@ -10,10 +10,10 @@ import jakarta.persistence.Table;
 public class Person {
 
     @Column(name = "phone_number")
-    protected long phone_number;
+    protected long phoneNumber;
 
     @Column(name = "city_of_living")
-    protected String city_of_living;
+    protected String cityOfLiving;
 
     @EmbeddedId
     protected PersonPrKey key;
@@ -21,24 +21,24 @@ public class Person {
 
     public Person(){}
 
-    public long getPhone_number() {
-        return phone_number;
+    public long getPhoneNumber() {
+        return phoneNumber;
     }
 
     public PersonPrKey getKey() {
         return key;
     }
 
-    public String getCity_of_living() {
-        return city_of_living;
+    public String getCityOfLiving() {
+        return cityOfLiving;
     }
 
-    public void setPhone_number(long phone_number) {
-        this.phone_number = phone_number;
+    public void setPhoneNumber(long phoneNumber) {
+        this.phoneNumber = phoneNumber;
     }
 
-    public void setCity_of_living(String city_of_living) {
-        this.city_of_living = city_of_living;
+    public void setCityOfLiving(String cityOfLiving) {
+        this.cityOfLiving = cityOfLiving;
     }
 
     public void setKey(PersonPrKey key) {

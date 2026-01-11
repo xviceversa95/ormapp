@@ -2,7 +2,8 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/ormproject.iml" filepath="$PROJECT_DIR$/.idea/ormproject.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/ormapp.iml" filepath="$PROJECT_DIR$/.idea/ormapp.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ormproject/ormproject.iml" filepath="$PROJECT_DIR$/ormproject/ormproject.iml" />
     </modules>
   </component>
 </project>
