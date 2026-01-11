@@ -16,7 +16,7 @@ public class PersonsRepository {
     private EntityManager entityManager;
 
     public List<Person> getPersonByCity(String city){
-        return entityManager.createQuery("SELECT e FROM Person e WHERE e.city_of_living = :city", Person.class)
+        return entityManager.createQuery("SELECT e FROM Person e WHERE e.cityOfLiving = :city", Person.class)
                 .setParameter("city", city)
                 .getResultList();
     }
